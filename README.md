@@ -80,7 +80,7 @@ dataset/
     └── ...
 
 🧾 Full dataset (1929 real + 1929 fake) can be downloaded from:
-👉 Google Drive – Fake Currency Dataset
+👉 Google Drive Link – [Fake Currency Dataset](https://drive.google.com/drive/folders/15W0C4aQM1-4DQirJlfHas1DvwCdVBfF_?usp=sharing)
 
 ### Running the Project
 
